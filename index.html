@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmaco-Scribe | Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="auth-container" class="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 z-50">
+        <div class="bg-[#FDFBF5] p-8 rounded-xl shadow-2xl w-full max-w-sm mx-4 relative text-center animate-slide-up border border-[#DCD0C0]">
+            <div class="flex justify-center items-center gap-4 mb-6">
+                <img src="logo.jpg" alt="Pharmaco-Scribe Logo" class="h-16 w-16">
+                <h1 class="text-3xl font-extrabold text-[#5C4033]">Pharmaco-Scribe</h1>
+            </div>
+            <p class="text-gray-500 mb-6">Login to track your progress.</p>
+            <div class="space-y-4">
+                <input type="text" id="username-input" placeholder="Enter your name" class="w-full p-3 border bg-white border-[#DCD0C0] text-[#5C4033] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#C19A6B]">
+                <button id="login-btn" class="font-bold py-3 px-8 rounded-full shadow-lg transform transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-4 bg-[#5C4033] hover:bg-[#4a3329] text-white focus:ring-[#C19A6B] w-full">Start Learning</button>
+            </div>
+            <p class="text-xs text-gray-400 mt-4">No password needed. Your name is used to save progress.</p>
+        </div>
+    </div>
+
+    <div id="app-wrapper" class="hidden flex flex-col min-h-screen">
+        <nav class="navbar">
+            </nav>
+
+        <main class="container mx-auto p-4 flex-grow">
+            <section class="text-center py-20 animate-fade-in">
+                <img src="logo.jpg" alt="Pharmaco-Scribe Logo" class="h-48 w-48 mx-auto mb-8">
+                <h1 id="animated-title" class="text-5xl md:text-6xl font-extrabold text-[#5C4033] mb-4 h-24 md:h-32"></h1>
+                <p class="text-xl text-gray-500 mb-8 max-w-3xl mx-auto">Your ultimate digital guide to pharmacy reference books. Search topics, test your knowledge with interactive tools, and track your progress seamlessly.</p>
+                <div class="flex justify-center gap-4">
+                    <a href="search.html" class="font-bold py-3 px-8 rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105 focus:outline-none focus:ring-4 bg-[#5C4033] hover:bg-[#4a3329] text-white focus:ring-[#C19A6B] flex items-center">
+                        <i class="fa-solid fa-search mr-2"></i>Start Searching
+                    </a>
+                    <a href="learn.html" class="font-bold py-3 px-8 rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105 focus:outline-none focus:ring-4 bg-[#DCD0C0] text-[#5C4033] hover:bg-[#c9bbae] focus:ring-gray-500">
+                        Test Your Knowledge
+                    </a>
+                </div>
+            </section>
+
+            <section class="py-16">
+                <h2 class="text-4xl font-bold text-[#5C4033] mb-12 text-center">Why Pharmaco-Scribe?</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-[#FDFBF5] p-6 rounded-2xl shadow-lg border border-[#DCD0C0] text-center animate-slide-up" style="animation-delay: 0.1s;">
+                        <div class="mx-auto mb-4 w-16 h-16 rounded-full flex items-center justify-center text-2xl bg-[#EFEBE0] text-[#C19A6B]">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-[#5C4033] mb-2">Quick Search</h3>
+                        <p class="text-gray-500">Instantly find detailed information on any drug or topic from trusted reference books.</p>
+                    </div>
+                    <div class="bg-[#FDFBF5] p-6 rounded-2xl shadow-lg border border-[#DCD0C0] text-center animate-slide-up" style="animation-delay: 0.2s;">
+                        <div class="mx-auto mb-4 w-16 h-16 rounded-full flex items-center justify-center text-2xl bg-[#EFEBE0] text-[#C19A6B]">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-[#5C4033] mb-2">Interactive Flashcards</h3>
+                        <p class="text-gray-500">Memorize key facts and mechanisms with our easy-to-use flashcard system.</p>
+                    </div>
+                    <div class="bg-[#FDFBF5] p-6 rounded-2xl shadow-lg border border-[#DCD0C0] text-center animate-slide-up" style="animation-delay: 0.3s;">
+                        <div class="mx-auto mb-4 w-16 h-16 rounded-full flex items-center justify-center text-2xl bg-[#EFEBE0] text-[#C19A6B]">
+                           <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-[#5C4033] mb-2">Knowledge Quizzes</h3>
+                        <p class="text-gray-500">Test your understanding and identify weak spots with dynamic quizzes.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="footer text-gray-500 text-center py-5 mt-auto border-t border-[#DCD0C0]">
+             </footer>
+    </div>
+    
+    <!-- NEW: About Us Modal -->
+    <div id="about-us-modal" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden items-center justify-center p-4">
+        <div class="bg-[#FDFBF5] p-8 rounded-2xl shadow-2xl w-full max-w-2xl mx-auto relative border border-[#DCD0C0] animate-slide-up text-center">
+            <button id="close-about-modal-btn" class="absolute top-4 right-4 text-gray-400 hover:text-red-600 transition-colors text-2xl">
+                <i class="fa-solid fa-times-circle"></i>
+            </button>
+            <h2 class="text-3xl font-extrabold text-[#5C4033] mb-6">About Us</h2>
+            
+            <div class="text-left space-y-6">
+                <div>
+                    <h3 class="text-xl font-bold text-[#C19A6B] mb-2">Objective</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Pharmaco-Scribe is a dedicated digital platform designed to simplify the complex world of pharmacology for pharmacy students. Our goal is to provide a comprehensive, interactive, and user-friendly tool that transforms dense reference material into an engaging learning experience, helping students master key concepts with confidence.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold text-[#C19A6B] mb-2">Authors</h3>
+                    <ul class="text-gray-700 text-lg list-none space-y-1">
+                        <li>ADITYA SUBHASH POL</li>
+                        <li>TEJAS ARUN SHIRSATH</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="text-sm text-gray-500 italic mt-8">
+                        All rights for this website and its content are reserved by the two authors mentioned above.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+

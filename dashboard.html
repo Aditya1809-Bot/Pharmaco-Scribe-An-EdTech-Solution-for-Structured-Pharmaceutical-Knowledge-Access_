@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmaco-Scribe | Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="app-wrapper" class="hidden flex flex-col min-h-screen">
+        <nav class="navbar">
+            </nav>
+
+        <main class="container mx-auto p-4 flex-grow animate-fade-in">
+            <section class="py-8">
+                <h1 class="text-4xl font-bold text-[#5C4033] mb-12 text-center">Your Performance Dashboard</h1>
+
+                <div class="max-w-3xl mx-auto bg-[#FDFBF5] p-6 rounded-2xl shadow-lg border border-[#DCD0C0]">
+                    <h2 class="text-2xl font-bold text-[#5C4033] mb-6 border-b border-[#DCD0C0] pb-4">Quiz History</h2>
+                    <div id="quiz-history-container" class="space-y-4">
+                        <p class="text-gray-500">Loading your quiz history...</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer class="footer text-gray-500 text-center py-5 mt-auto border-t border-[#DCD0C0]">
+             </footer>
+    </div>
+    
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+

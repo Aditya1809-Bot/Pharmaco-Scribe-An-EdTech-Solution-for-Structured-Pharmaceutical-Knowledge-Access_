@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmaco-Scribe | Search</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="app-wrapper" class="hidden flex flex-col min-h-screen">
+        <nav class="navbar">
+            </nav>
+
+        <main class="container mx-auto p-4 flex-grow animate-fade-in">
+            <section class="py-8">
+                <h1 class="text-4xl font-bold text-[#5C4033] mb-8 text-center">Search All Topics</h1>
+                <div class="max-w-2xl mx-auto relative">
+                    <div class="flex items-center">
+                         <span class="absolute left-4 text-gray-400"><i class="fa-solid fa-search"></i></span>
+                        <input type="text" id="search-input" placeholder="e.g., Beta blockers, antibiotics..."
+                               class="flex-grow w-full p-4 pl-12 border bg-white border-[#DCD0C0] text-[#5C4033] rounded-full focus:outline-none focus:ring-2 focus:ring-[#C19A6B] transition duration-300 text-lg">
+                    </div>
+                </div>
+            </section>
+            
+            <section id="search-results-wrapper" class="py-8 hidden">
+                 <h2 class="text-3xl font-bold text-[#5C4033] mb-8 text-center">Search Results</h2>
+                 <div id="search-results" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                     <!-- Search results will be injected here by app.js -->
+                 </div>
+            </section>
+
+            <section id="topics-section" class="py-8">
+                 <!-- This section is now hidden by default in the new app.js -->
+                 <div id="topics-list">
+                 </div>
+            </section>
+        </main>
+        
+        <footer class="footer text-gray-500 text-center py-5 mt-auto border-t border-[#DCD0C0]">
+             </footer>
+    </div>
+
+    <!-- Topic Content Modal -->
+    <div id="topic-modal" class="fixed inset-0 bg-black bg-opacity-60 z-50 hidden items-center justify-center p-4">
+        <div id="topic-modal-content" class="bg-[#FDFBF5] p-8 rounded-2xl shadow-2xl w-full max-w-3xl mx-auto relative border border-[#DCD0C0] animate-slide-up max-h-[90vh] overflow-y-auto">
+            <button id="close-modal-btn" class="absolute top-4 right-4 text-gray-400 hover:text-red-600 transition-colors text-2xl">
+                <i class="fa-solid fa-times-circle"></i>
+            </button>
+            <h1 id="modal-topic-title" class="text-3xl md:text-4xl font-extrabold text-[#5C4033] mb-2"></h1>
+            <p id="modal-topic-book-page" class="text-gray-500 mb-6"></p>
+
+            <div class="space-y-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-[#C19A6B] mb-3 border-b border-[#DCD0C0] pb-2">Summary</h2>
+                    <p id="modal-topic-summary" class="text-gray-600 leading-relaxed prose max-w-none">No summary available yet.</p>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold text-[#C19A6B] mb-3 border-b border-[#DCD0C0] pb-2">Key Points</h2>
+                    <ul id="modal-topic-key-points" class="space-y-3 text-gray-600 text-lg">
+                        <li>No key points available yet.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="pharmacology-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
